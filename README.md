@@ -1,5 +1,14 @@
 # Redis Iris Workshop
 
+> [!WARNING]
+> **This workshop is out of date.** It was built for Redis Iris (Preview) and hasn't been updated for the GA release, so parts of it no longer match the current product:
+>
+> - **Module 3 (Context Retriever)** teaches a service that is now called **Context Gateway**, using the older `context-surfaces` package.
+> - **Module 4 (LangCache)** teaches a service that is now called **Agent Playbooks**.
+> - **Module 5 (Agent Memory)** uses an older version of the Agent Memory API.
+>
+> To learn Redis Iris today, start with the [Getting Started with Redis Iris](https://redis.io/tutorials/getting-started-with-redis-iris/) tutorial and the [Redis Iris docs](https://redis.io/docs/latest/develop/ai/context-engine/).
+
 Build a smarter, faster AI agent with [Redis Iris](https://redis.io/iris/)  hands on, step by step.
 
 > **Workshop Guide** → [redis-iris-workshop.vercel.app](https://redis-iris-workshop.vercel.app)
